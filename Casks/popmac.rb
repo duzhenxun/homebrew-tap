@@ -2,8 +2,7 @@ cask "popmac" do
   version "1.0.7"
   sha256 "ab5307699c872462f4084af1ad8b3466c0fa1dc54bdd99479830aac83733559d"
 
-  url "https://github.com/duzhenxun/PopMac/releases/download/v#{version}/PopMac-#{version}.dmg",
-      verified: "github.com/duzhenxun/PopMac/"
+  url "https://github.com/duzhenxun/PopMac/releases/download/v#{version}/PopMac-#{version}.dmg"
   name "PopMac"
   desc "AI-powered native Mac cleaner, cache, port & startup manager"
   homepage "https://popmac.app/"
