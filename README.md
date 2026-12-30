@@ -5,14 +5,15 @@ Official Homebrew Tap for [PopMac](https://popmac.app) — AI-powered native Mac
 ## Install
 
 ```bash
-brew install --cask duzhenxun/tap/popmac
+brew tap duzhenxun/tap
+brew trust duzhenxun/tap   # required on Homebrew 5+ for third-party taps
+brew install --cask popmac
 ```
 
-Or tap first:
+Or install directly:
 
 ```bash
-brew tap duzhenxun/tap
-brew install --cask popmac
+brew install --cask duzhenxun/tap/popmac
 ```
 
 ## Upgrade
